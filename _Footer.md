@@ -1,0 +1,1 @@
+I had no problems in the lab, and all I did was build the start of a computer parts list with a few missing pieces like GPU, PSU, cooling options, and computer case.
