@@ -1,0 +1,1 @@
+I basically filled out a paper of questions about one of my processors, and described some components from different manufacturers. I ran into no issues completing this lab.
