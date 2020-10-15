@@ -1,0 +1,1 @@
+In this lab I described the basic function of a hard drive, and then promptly compared a bunch of different hard drives from the same manufacturer to check what was different between each drive. I had no problems with this lab.
