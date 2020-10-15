@@ -1,0 +1,1 @@
+In this lab I did a lot of work in the Windows Command Prompt as an elevated user. I found the handle count and PID of Firefox, along with some more CMD work.
