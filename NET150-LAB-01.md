@@ -1,0 +1,1 @@
+In this lab I learned the importance of nslookup, ipconfig, ping, and tracert commands.
