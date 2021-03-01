@@ -1,0 +1,2 @@
+What were some useful Packet Tracer Tips/Tricks you pick up (2 points)
+I learned that by default, Packet Tracer router ports are turned off. This means that even though I plugged everything in correctly, the router would not work until I learned I had to manually turn on each port on the router, unlike the switch which was really plug and play when it comes to functionality.
