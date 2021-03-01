@@ -1,0 +1,1 @@
+Wireshark is an interesting tool that lets one see detailed packet and protocol information that leaves and enters the device that is using it. I can use it to see the protocol, IP addresses, MAC addresses in the case of ARP, and much more.
