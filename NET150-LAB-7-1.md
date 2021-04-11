@@ -1,0 +1,1 @@
+Nothing was too difficult about this lab as I figured out the subnets beforehand and then simply applied them in Packet Tracer. 
