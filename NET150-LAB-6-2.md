@@ -1,0 +1,1 @@
+The main difficulty I had was getting the serial connections to work properly, but after talking to a friend of mine, she helped me figure it out. Otherwise the whole subnetting thing wasn't so bad as one would simply run the numbers beforehand on what you need for how many given systems for a given subnet.
